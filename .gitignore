@@ -1,0 +1,93 @@
+# ==========================================
+# SECRETS & API KEYS (Critical for AI)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*serviceaccount*.json
+secrets/
+
+# ==========================================
+# AI MODELS, WEIGHTS & VECTOR DATABASES
+# ==========================================
+models/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+*.h5
+*.ckpt
+*.pkl
+*.joblib
+
+# Local Vector Stores & Embeddings
+chroma_db/
+faiss_index/
+qdrant_storage/
+*.sqlite3
+*.db
+*.faiss
+
+# ==========================================
+# DATASETS & EXPERIMENT TRACKING
+# ==========================================
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.parquet
+*.arrow
+*.tfrecord
+wandb/
+mlruns/
+lightning_logs/
+runs/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ==========================================
+# PYTHON CORE & VIRTUAL ENVIRONMENTS
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.uv/
+.pdm-python
+.pixi/
+
+# ==========================================
+# PACKAGING, LOGS & CACHES
+# ==========================================
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/
+*.log
+
+# ==========================================
+# IDES & OS FILES
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
